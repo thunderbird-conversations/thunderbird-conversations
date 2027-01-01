@@ -23,7 +23,7 @@
     "react-redux": "9.3.3",
     "redux": "5.0.1",
     "webpack": "5.114.5",
-    "webpack-cli": "7.3.4"
+    "webpack-cli": "8.0.0"
   },
   "devDependencies": {
     "@eslint-react/eslint-plugin": "5.30.10",
