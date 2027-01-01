@@ -4,11 +4,6 @@
    - file, You can obtain one at https://mozilla.org/MPL/2.0/. -->
 <html>
   <head>
-    <link
-      rel="stylesheet"
-      type="text/css"
-      href="chrome://messenger/skin/tagColors.css"
-    />
     <!-- Keep the order! -->
     <link
       rel="stylesheet"
@@ -32,7 +27,8 @@
       media="print"
       href="../content/print.css"
     />
-    <script type="text/javascript" src="stubGlobals.js"></script>
+    <script type="text/javascript" src="./stubGlobals.js"></script>
+    <script type="module" src="./stub.mjs"></script>
     <meta
       http-equiv="Content-Security-Policy"
       content="default-src chrome:; frame-src *; object-src 'none'; style-src chrome: 'unsafe-inline'; img-src chrome: blob:;"
